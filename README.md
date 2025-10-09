@@ -22,3 +22,8 @@ Graduate student focused on **Multimodal LLMs**.
 - Better multimodal retrieval reranking
 - Robust science/engineering benchmark protocols
 - Data-efficient adaptation for medium-size VLMs
+
+## Reading Themes
+- Long-context multimodal reasoning
+- Agentic planning with visual grounding
+- Efficient evaluation and error taxonomy
